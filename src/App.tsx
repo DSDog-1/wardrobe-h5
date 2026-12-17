@@ -1,10 +1,13 @@
+import { Outlet } from 'react-router-dom'
+import BottomNav from '@/components/BottomNav'
 
-function App() {
+export default function MainLayout() {
   return (
-    <div>
-      <h1>Hello World</h1>
+    <div className="app-layout">
+      <div className="app-content">
+        <Outlet />
+      </div>
+      <BottomNav />
     </div>
-  );
+  )
 }
-export default App;
-
